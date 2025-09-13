@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amit Shoes Website</title>
+
+  <!-- Montserrat Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header with Logo and Menu -->
+  <header>
+    <div class="logo">
+      <h2>AmitShoes</h2>
+    </div>
+
+    <!-- Hamburger Icon for Mobile -->
+    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+
+    <!-- Navigation Menu -->
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#" class="active">Product</a></li>
+        <li><a href="#">Service</a></li>
+        <li><a href="#">Tracking</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="text-container">
+      <h1>Sports<br><span>Shoes</span></h1>
+      <p>
+        Experience unmatched comfort and durability with our premium shoes, designed for those who never stop moving. Crafted from high-quality, breathable materials, these shoes provide all-day support whether you're running, walking, or just living life on the go.
+      </p>
+      <a href="#" class="button">Shop Now</a>
+    </div>
+
+    <div class="image-container">
+      <!-- Main Shoe Image -->
+      <img src="image/shoes1.png" alt="Main Shoe" class="shoes-image" width="450px" />
+
+      <!-- Thumbnails -->
+      <div class="product-item">
+        <div class="icon"><img src="image/shoes1.png" data-src="image/shoes1.png" alt="shoe1" /></div>
+        <div class="icon"><img src="image/shoes2.png" data-src="image/shoes2.png" alt="shoe2" /></div>
+        <div class="icon"><img src="image/shoes3.png" data-src="image/shoes3.png" alt="shoe3" /></div>
+        <div class="icon"><img src="image/shoes5.png" data-src="image/shoes5.png" alt="shoe5" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- More Product Images -->
+  <div class="more-products">
+    <h3>More Styles</h3>
+    <div class="product-item">
+      <div class="icon"><img src="image/shoes6.png" data-src="image/shoes6.png" alt="shoe6" /></div>
+      <div class="icon"><img src="image/shoes7.png" data-src="image/shoes7.png" alt="shoe7" /></div>
+      <div class="icon"><img src="image/shoes8.png" data-src="image/shoes8.png" alt="shoe8" /></div>
+      <div class="icon"><img src="image/shoes9.png" data-src="image/shoes9.png" alt="shoe9" /></div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
